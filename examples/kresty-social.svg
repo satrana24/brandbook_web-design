@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Карточка для соцсетей: КРЕСТЫ. Пространство новых смыслов"
+    viewBox="0 0 600 600" style="font-family:'Anonymous Pro',sans-serif;letter-spacing:normal" fill="#E9E9E9">
+    <rect width="600" height="600" fill="#433333"/>
+    <g font-size="21" font-weight="700">
+      <text x="36" y="51">Открытая программа</text><text x="564" y="51" text-anchor="end">21.06 / 18:00</text>
+      <path d="M36 70H564M36 538H564" stroke="#E9E9E9" stroke-width="2"/>
+      <text x="36" y="573">Вход свободный</text>
+      <text x="564" y="573" text-anchor="end">02 / 02</text>
+    </g><text font-size="68" font-weight="700" text-anchor="middle">
+    <tspan x="300" y="168.07999999999998">КРЕСТЫ</tspan>
+  </text><g transform="translate(300 306) scale(0.825)">
+    <path fill="#EB4A38" transform="rotate(0)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(11.25)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(22.5)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(33.75)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(45)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(56.25)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(67.5)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(78.75)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(90)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(101.25)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(112.5)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(123.75)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(135)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(146.25)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(157.5)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(168.75)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(180)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(191.25)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(202.5)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(213.75)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(225)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(236.25)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(247.5)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(258.75)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(270)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(281.25)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(292.5)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(303.75)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(315)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(326.25)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(337.5)" d="M-5 -100h10L3 -50H-3Z"/><path fill="#EB4A38" transform="rotate(348.75)" d="M-5 -100h10L3 -50H-3Z"/>
+    <path d="M-23 -70H23V-23H70V23H23V70H-23V23H-70V-23H-23Z" transform="scale(.48)" fill="#E9E9E9"/>
+  </g><text font-size="38" font-weight="700" text-anchor="middle">
+    <tspan x="300" y="455.5">Пространство новых</tspan><tspan x="300" y="498.06">смыслов</tspan>
+  </text>
+  </svg>
