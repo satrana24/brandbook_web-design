@@ -1,0 +1,32 @@
+@page {size:A4 portrait;margin:14mm}
+@media print {
+  * {-webkit-print-color-adjust:exact;print-color-adjust:exact;animation:none!important;transition:none!important}
+  :root {--gap:6mm}
+  html,body {width:auto;background:white!important;margin:0;font-size:11pt}
+  header,footer,nav,dialog,button,form,.skip,.button,#storage-message,#notice,
+  main:has(#result)>:not(#result),.step-meta,.step-actions,.draft,.result-actions {display:none!important}
+  main {margin:0}
+  .summary-heading {padding-bottom:5mm;margin-bottom:5mm}
+  .summary-heading span {font-size:14pt}
+  .summary-heading h2 {font-size:27pt;letter-spacing:normal;line-height:1.12}
+  .summary-heading p {font-size:15pt}
+  .summary dl>div {padding:3mm 0;display:grid;grid-template-columns:28% 1fr;gap:4%}
+  .summary h3,.result-art h3 {font-size:18pt;margin:7mm 0 4mm;break-after:avoid}
+  .summary .strip {font-size:12pt}
+  .summary .strip i {height:18mm}
+  .summary .type-sample {padding:5mm}
+  .summary .type-sample>div {font-size:min(18pt,1.5em)!important}
+  .summary-heading,.summary dl>div,.strip,.type-sample,.mockups,figure {break-inside:avoid}
+  .result-art {break-before:page}
+  .result-art h3 {margin-top:0}
+  .mockups {display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+  .mockups figcaption {font-size:10pt}
+  .result-art .hint {margin-top:8mm}
+}
+/* В альбомной ориентации оба макета можно напечатать крупнее на одном листе A4. */
+@page layouts {size:A4 landscape;margin:12mm 14mm}
+@media print {
+  .result-art {page:layouts}
+  .result-art .mockups {grid-template-columns:40fr 55fr;gap:8mm}
+  .result-art .hint {margin:3mm 0 0}
+}
