@@ -1,0 +1,2 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320">
+    <rect width="600" height="320" fill="#E9E9E9"/><defs><pattern id="cells" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#433333" stroke-width="2" fill="none"/></pattern></defs><rect width="600" height="320" fill="url(#cells)"/><path d="M0 160H600M320 0V320" stroke="#EB4A38" stroke-width="5"/></svg>

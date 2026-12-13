@@ -10,28 +10,24 @@
   <link rel="preload" href="./assets/fonts/Inter-400.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="./css/common.css">
   <link rel="stylesheet" href="./css/layout.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/pages.css">
   <link rel="stylesheet" href="./css/responsive.css">
-  <script type="module" src="./js/state.js"></script>
+  <link rel="stylesheet" href="./css/print.css">
+  <script type="module" src="./js/main.js"></script>
 </head>
 <body>
-  <header>
-    <div class="signature">
-      <span class="mark"><img width="35" height="35" src="./assets/icons/mark.svg" alt="">КРЕСТЫ</span>
-      <span>Интерактивный брендбук</span>
-    </div>
-  </header>
+  <a class="skip" href="#main">К содержанию страницы</a>
+  <header id="header"></header>
   <div id="storage-message" role="status" hidden></div>
-  <main>
-    <section class="hero">
-      <div>
-        <h1>Пространство<br>новых смыслов<span class="stop">.</span></h1>
-        <p>Интерактивное руководство по визуальной идентичности общественного пространства „Кресты“.</p>
-      </div>
-      <div class="hero-art">
-        <img src="./assets/graphics/architecture.svg" alt="Условная аксонометрия исторического комплекса">
-      </div>
-    </section>
-  </main>
-  <footer>Учебная версия · Айдентика и правила предварительные</footer>
+  <main id="main" tabindex="-1"><noscript>Для работы интерактивного брендбука включите JavaScript в браузере.</noscript></main>
+  <footer></footer>
+  <dialog id="search" aria-labelledby="search-title"></dialog>
+  <dialog id="confirm" aria-labelledby="confirm-title">
+    <h2 id="confirm-title">Сбросить настройки?</h2>
+    <p>Бриф, палитра, шрифт и композиция вернутся к демонстрационным значениям. Выбранная роль и настройки совместного брендирования сохранятся.</p>
+    <form method="dialog" class="row"><button autofocus value="cancel">Отмена</button><button class="solid" value="reset">Сбросить</button></form>
+  </dialog>
+  <div id="notice" role="status"></div>
 </body>
 </html>
